@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ascendion\\source\\repos\\WebAPIRepo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1D8270CE-6D9B-48E3-A152-53BCC9B160A6}|WebAPIRepo\\WebAPIRepo.csproj|c:\\users\\ascendion\\source\\repos\\webapirepo\\webapirepo\\repos\\icustomerrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D8270CE-6D9B-48E3-A152-53BCC9B160A6}|WebAPIRepo\\WebAPIRepo.csproj|solutionrelative:webapirepo\\repos\\icustomerrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D8270CE-6D9B-48E3-A152-53BCC9B160A6}|WebAPIRepo\\WebAPIRepo.csproj|c:\\users\\ascendion\\source\\repos\\webapirepo\\webapirepo\\repos\\customerrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D8270CE-6D9B-48E3-A152-53BCC9B160A6}|WebAPIRepo\\WebAPIRepo.csproj|solutionrelative:webapirepo\\repos\\customerrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D8270CE-6D9B-48E3-A152-53BCC9B160A6}|WebAPIRepo\\WebAPIRepo.csproj|c:\\users\\ascendion\\source\\repos\\webapirepo\\webapirepo\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D8270CE-6D9B-48E3-A152-53BCC9B160A6}|WebAPIRepo\\WebAPIRepo.csproj|solutionrelative:webapirepo\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D8270CE-6D9B-48E3-A152-53BCC9B160A6}|WebAPIRepo\\WebAPIRepo.csproj|c:\\users\\ascendion\\source\\repos\\webapirepo\\webapirepo\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D8270CE-6D9B-48E3-A152-53BCC9B160A6}|WebAPIRepo\\WebAPIRepo.csproj|solutionrelative:webapirepo\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D8270CE-6D9B-48E3-A152-53BCC9B160A6}|WebAPIRepo\\WebAPIRepo.csproj|c:\\users\\ascendion\\source\\repos\\webapirepo\\webapirepo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D8270CE-6D9B-48E3-A152-53BCC9B160A6}|WebAPIRepo\\WebAPIRepo.csproj|solutionrelative:webapirepo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D8270CE-6D9B-48E3-A152-53BCC9B160A6}|WebAPIRepo\\WebAPIRepo.csproj|c:\\users\\ascendion\\source\\repos\\webapirepo\\webapirepo\\data\\customerdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D8270CE-6D9B-48E3-A152-53BCC9B160A6}|WebAPIRepo\\WebAPIRepo.csproj|solutionrelative:webapirepo\\data\\customerdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D8270CE-6D9B-48E3-A152-53BCC9B160A6}|WebAPIRepo\\WebAPIRepo.csproj|c:\\users\\ascendion\\source\\repos\\webapirepo\\webapirepo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1D8270CE-6D9B-48E3-A152-53BCC9B160A6}|WebAPIRepo\\WebAPIRepo.csproj|solutionrelative:webapirepo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D8270CE-6D9B-48E3-A152-53BCC9B160A6}|WebAPIRepo\\WebAPIRepo.csproj|c:\\users\\ascendion\\source\\repos\\webapirepo\\webapirepo\\migrations\\customerdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D8270CE-6D9B-48E3-A152-53BCC9B160A6}|WebAPIRepo\\WebAPIRepo.csproj|solutionrelative:webapirepo\\migrations\\customerdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D8270CE-6D9B-48E3-A152-53BCC9B160A6}|WebAPIRepo\\WebAPIRepo.csproj|c:\\users\\ascendion\\source\\repos\\webapirepo\\webapirepo\\migrations\\20250910052419_firstmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D8270CE-6D9B-48E3-A152-53BCC9B160A6}|WebAPIRepo\\WebAPIRepo.csproj|solutionrelative:webapirepo\\migrations\\20250910052419_firstmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ascendion\\source\\repos\\WebAPIRepo\\WebAPIRepo\\Migrations\\20250910053054_secondmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebAPIRepo\\Migrations\\20250910053054_secondmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomersController.cs",
+              "DocumentMoniker": "C:\\Users\\Ascendion\\source\\repos\\WebAPIRepo\\WebAPIRepo\\Controllers\\CustomersController.cs",
+              "RelativeDocumentMoniker": "WebAPIRepo\\Controllers\\CustomersController.cs",
+              "ToolTip": "C:\\Users\\Ascendion\\source\\repos\\WebAPIRepo\\WebAPIRepo\\Controllers\\CustomersController.cs",
+              "RelativeToolTip": "WebAPIRepo\\Controllers\\CustomersController.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAADwvygAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T06:49:59.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomerRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Ascendion\\source\\repos\\WebAPIRepo\\WebAPIRepo\\Repos\\CustomerRepo.cs",
+              "RelativeDocumentMoniker": "WebAPIRepo\\Repos\\CustomerRepo.cs",
+              "ToolTip": "C:\\Users\\Ascendion\\source\\repos\\WebAPIRepo\\WebAPIRepo\\Repos\\CustomerRepo.cs",
+              "RelativeToolTip": "WebAPIRepo\\Repos\\CustomerRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T05:38:04.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ICustomerRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Ascendion\\source\\repos\\WebAPIRepo\\WebAPIRepo\\Repos\\ICustomerRepo.cs",
+              "RelativeDocumentMoniker": "WebAPIRepo\\Repos\\ICustomerRepo.cs",
+              "ToolTip": "C:\\Users\\Ascendion\\source\\repos\\WebAPIRepo\\WebAPIRepo\\Repos\\ICustomerRepo.cs",
+              "RelativeToolTip": "WebAPIRepo\\Repos\\ICustomerRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T05:37:44.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CustomerDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Ascendion\\source\\repos\\WebAPIRepo\\WebAPIRepo\\Data\\CustomerDbContext.cs",
+              "RelativeDocumentMoniker": "WebAPIRepo\\Data\\CustomerDbContext.cs",
+              "ToolTip": "C:\\Users\\Ascendion\\source\\repos\\WebAPIRepo\\WebAPIRepo\\Data\\CustomerDbContext.cs",
+              "RelativeToolTip": "WebAPIRepo\\Data\\CustomerDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T05:10:31.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\Ascendion\\source\\repos\\WebAPIRepo\\WebAPIRepo\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "WebAPIRepo\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\Ascendion\\source\\repos\\WebAPIRepo\\WebAPIRepo\\Models\\Customer.cs",
+              "RelativeToolTip": "WebAPIRepo\\Models\\Customer.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T05:02:09.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Ascendion\\source\\repos\\WebAPIRepo\\WebAPIRepo\\appsettings.json",
+              "RelativeDocumentMoniker": "WebAPIRepo\\appsettings.json",
+              "ToolTip": "C:\\Users\\Ascendion\\source\\repos\\WebAPIRepo\\WebAPIRepo\\appsettings.json",
+              "RelativeToolTip": "WebAPIRepo\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-10T05:15:31.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Ascendion\\source\\repos\\WebAPIRepo\\WebAPIRepo\\Program.cs",
+              "RelativeDocumentMoniker": "WebAPIRepo\\Program.cs",
+              "ToolTip": "C:\\Users\\Ascendion\\source\\repos\\WebAPIRepo\\WebAPIRepo\\Program.cs",
+              "RelativeToolTip": "WebAPIRepo\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T05:18:45.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CustomerDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\Ascendion\\source\\repos\\WebAPIRepo\\WebAPIRepo\\Migrations\\CustomerDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "WebAPIRepo\\Migrations\\CustomerDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\Ascendion\\source\\repos\\WebAPIRepo\\WebAPIRepo\\Migrations\\CustomerDbContextModelSnapshot.cs",
+              "RelativeToolTip": "WebAPIRepo\\Migrations\\CustomerDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T05:33:07.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20250910052419_FirstMigration.cs",
+              "DocumentMoniker": "C:\\Users\\Ascendion\\source\\repos\\WebAPIRepo\\WebAPIRepo\\Migrations\\20250910052419_FirstMigration.cs",
+              "RelativeDocumentMoniker": "WebAPIRepo\\Migrations\\20250910052419_FirstMigration.cs",
+              "ToolTip": "C:\\Users\\Ascendion\\source\\repos\\WebAPIRepo\\WebAPIRepo\\Migrations\\20250910052419_FirstMigration.cs",
+              "RelativeToolTip": "WebAPIRepo\\Migrations\\20250910052419_FirstMigration.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T05:24:19.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20250910053054_secondmigration.cs",
+              "DocumentMoniker": "C:\\Users\\Ascendion\\source\\repos\\WebAPIRepo\\WebAPIRepo\\Migrations\\20250910053054_secondmigration.cs",
+              "RelativeDocumentMoniker": "WebAPIRepo\\Migrations\\20250910053054_secondmigration.cs",
+              "ToolTip": "C:\\Users\\Ascendion\\source\\repos\\WebAPIRepo\\WebAPIRepo\\Migrations\\20250910053054_secondmigration.cs",
+              "RelativeToolTip": "WebAPIRepo\\Migrations\\20250910053054_secondmigration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T05:30:54.541Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
